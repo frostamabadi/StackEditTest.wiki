@@ -1,1 +1,1 @@
-Welcome to the StackEditTest wiki!
+Welcome to the wiki!
